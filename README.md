@@ -14,7 +14,7 @@ A community-maintained marketplace for Claude Code plugins, skills, agents, and 
 
 ---
 
-## Available Plugins (12)
+## Available Plugins (13)
 
 | Plugin | Category | Description |
 |--------|----------|-------------|
@@ -30,6 +30,7 @@ A community-maintained marketplace for Claude Code plugins, skills, agents, and 
 | [adversarial-testing](#adversarial-testing) | testing | Find real bugs with adversarial test generation |
 | [doc-linter](#doc-linter) | testing | Validate docs by simulating a zero-knowledge developer |
 | [error-therapist](#error-therapist) | development | Rewrite cryptic error messages to be helpful |
+| [lead-scorer-outreach](#lead-scorer-outreach) | productivity | Run B2B marketing and sales from Claude Code |
 
 ---
 
@@ -254,6 +255,28 @@ Audit and rewrite error messages to be helpful and actionable.
 ```bash
 /plugin install error-therapist@jimmc414
 ```
+
+---
+
+### lead-scorer-outreach
+
+**Category** productivity · **Version** 1.0.26
+
+[Lead Scorer Outreach](https://lead-scorer.com/plugin) connects Claude Code to a shared Lead Scorer
+workspace over OAuth. Its 32 skills cover market monitoring, content planning, prospect scoring,
+outbound drafts, and sales follow-up. Review posts and comments, schedule approved LinkedIn content,
+and track opportunities through closing from the same workspace.
+
+The marketplace fetches this proprietary plugin from the
+[publisher's repository](https://github.com/nymphar-ai/lead-scorer-plugin).
+A free Lead Scorer plan is available. Some enrichment tools consume credits.
+
+```bash
+/plugin marketplace add jimmc414/claude-code-plugin-marketplace
+/plugin install lead-scorer-outreach@community-claude-plugins
+```
+
+Use `/mcp` to connect your account. See the [MCP setup guide](https://lead-scorer.com/docs/mcp).
 
 ---
 

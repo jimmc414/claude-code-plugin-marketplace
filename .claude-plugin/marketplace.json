@@ -19,6 +19,22 @@
       "description": "Deployment automation tools for common platforms",
       "keywords": ["deploy", "ci-cd", "docker", "automation"],
       "category": "devops"
+    },
+    {
+      "name": "lead-scorer-outreach",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nymphar-ai/lead-scorer-plugin.git",
+        "path": "plugins/lead-scorer-outreach",
+        "sha": "466f8005185bf2b3d2c2374ed349e2d2b78a9020"
+      },
+      "description": "Connect a Lead Scorer workspace to Claude Code for market monitoring, LinkedIn content, prospect qualification, and sales follow-up.",
+      "keywords": ["mcp", "b2b-marketing", "linkedin", "crm", "sales"],
+      "category": "productivity",
+      "author": {
+        "name": "NYMPHAR.AI",
+        "url": "https://lead-scorer.com"
+      }
     }
   ],
   "categories": [
